@@ -1,0 +1,5 @@
+.oar/
+__pycache__/
+*.gguf
+*.part
+.DS_Store

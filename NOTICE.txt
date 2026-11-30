@@ -1,0 +1,26 @@
+Oar model distribution by RamWeave, version 1.0.0
+
+SmolLM2-360M-Instruct (Q8_0)
+Model and GGUF published by Hugging Face's Smol Models Research team (HuggingFaceTB).
+Original weights: https://huggingface.co/HuggingFaceTB/SmolLM2-360M-Instruct
+GGUF revision: https://huggingface.co/HuggingFaceTB/SmolLM2-360M-Instruct-GGUF/tree/593b5a2e04c8f3e4ee880263f93e0bd2901ad47f
+Licence: Apache License, Version 2.0.
+
+SmolLM3-3B (Q4_K_M)
+Model by Hugging Face's Smol Models Research team (HuggingFaceTB).
+GGUF conversion published by ggml-org.
+Original weights: https://huggingface.co/HuggingFaceTB/SmolLM3-3B
+GGUF revision: https://huggingface.co/ggml-org/SmolLM3-3B-GGUF/tree/4965cb60b150737b68a0408c36aeefb65078f894
+Licence: Apache License, Version 2.0.
+
+Both distributed GGUF files are byte-for-byte copies of the named publishers'
+files. Their full Apache 2.0 licence accompanies this release in Apache-2.0.txt
+and at the root of the source tree.
+
+RamWeave supplies the runner, download verification, profiles and documentation.
+These are licensed under the MIT Licence in LICENSE.
+
+Setup obtains the official llama.cpp b12503 release from ggml-org.
+llama.cpp is distributed under the MIT Licence. The project's full notice is
+in llama.cpp-MIT.txt and in the downloaded runtime.
+Source: https://github.com/ggml-org/llama.cpp/tree/4577932fab595eaa8b27ad71734d5de1f3c07d8c
